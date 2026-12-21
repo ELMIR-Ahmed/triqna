@@ -1,0 +1,262 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1800" height="1270" viewBox="0 0 1800 1270">
+<defs>
+<filter id="sh" x="-10%" y="-10%" width="120%" height="140%"><feDropShadow dx="0" dy="1.5" stdDeviation="1.6" flood-color="#14213D" flood-opacity="0.12"/></filter>
+<marker id="a_gray" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6B7280"/></marker>
+<marker id="a_blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1F6FEB"/></marker>
+<marker id="a_teal" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0E9F8E"/></marker>
+<marker id="a_purple" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7B4FD6"/></marker>
+<marker id="a_navy" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#14213D"/></marker>
+</defs>
+<rect width="1800" height="1270" fill="#F7F9FC"/>
+<rect width="1800" height="78" fill="#14213D"/>
+<rect y="78" width="1800" height="4" fill="#1F6FEB"/>
+<rect y="78" width="540" height="4" fill="#0E9F8E"/>
+<text xml:space="preserve" x="36" y="36" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="13" font-weight="bold" fill="#8FB8FF" text-anchor="start">TRIQNA</text>
+<text xml:space="preserve" x="36" y="62" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="24" font-weight="bold" fill="#FFFFFF" text-anchor="start">Architecture de déploiement : AWS EC2 · Docker Compose · Ansible</text>
+<text xml:space="preserve" x="1764" y="36" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="13" font-weight="normal" fill="#C9D6EA" text-anchor="end">Plateforme de covoiturage en microservices</text>
+<text xml:space="preserve" x="1764" y="60" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="13" font-weight="normal" fill="#C9D6EA" text-anchor="end">Environnement de production</text>
+<rect x="30" y="104" width="440" height="72" rx="9" fill="#FFFFFF" stroke="#1E2430" stroke-width="1.6" filter="url(#sh)"/>
+<text xml:space="preserve" x="250.0" y="138.0" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="14" font-weight="bold" fill="#1E2430" text-anchor="middle">GitHub · dépôt triqna</text>
+<text xml:space="preserve" x="250.0" y="155.0" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="11" font-weight="normal" fill="#5B6472" text-anchor="middle">branche main · source unique du code et de l'infrastructure</text>
+<rect x="30" y="214" width="440" height="872" rx="12" fill="#FFFFFF" stroke="#7B4FD6" stroke-width="1.6"/>
+<rect x="44" y="202" width="220.0" height="24" rx="12" fill="#7B4FD6" stroke="#7B4FD6" stroke-width="1.2"/>
+<rect x="48" y="208" width="11" height="11" rx="2" fill="none" stroke="white" stroke-width="1.6"/><rect x="51" y="211" width="5" height="5" fill="white"/>
+<text xml:space="preserve" x="68" y="219" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="12.5" font-weight="bold" fill="#FFFFFF" text-anchor="start">Poste de l'administrateur</text>
+<rect x="50" y="240" width="400" height="330" rx="9" fill="#F7F9FC" stroke="#D8DEE8" stroke-width="1.2"/>
+<text xml:space="preserve" x="66" y="266" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="14" font-weight="bold" fill="#14213D" text-anchor="start">Dépôt local</text>
+<text xml:space="preserve" x="66" y="294.0" font-family="DejaVu Sans Mono, monospace" font-size="11.3" font-weight="bold" fill="#1E2430" text-anchor="start">triqna/</text>
+<text xml:space="preserve" x="66" y="315.5" font-family="DejaVu Sans Mono, monospace" font-size="11.3" font-weight="bold" fill="#1E2430" text-anchor="start">├── apps/</text>
+<text xml:space="preserve" x="66" y="337.0" font-family="DejaVu Sans Mono, monospace" font-size="11.3" font-weight="normal" fill="#1E2430" text-anchor="start">│   ├── triqna-gateway/    Spring Cloud Gateway</text>
+<text xml:space="preserve" x="66" y="358.5" font-family="DejaVu Sans Mono, monospace" font-size="11.3" font-weight="normal" fill="#1E2430" text-anchor="start">│   ├── auth-service/      Spring Boot</text>
+<text xml:space="preserve" x="66" y="380.0" font-family="DejaVu Sans Mono, monospace" font-size="11.3" font-weight="normal" fill="#1E2430" text-anchor="start">│   ├── rides-service/     ASP.NET Core</text>
+<text xml:space="preserve" x="66" y="401.5" font-family="DejaVu Sans Mono, monospace" font-size="11.3" font-weight="normal" fill="#1E2430" text-anchor="start">│   ├── bookings-service/  ASP.NET Core</text>
+<text xml:space="preserve" x="66" y="423.0" font-family="DejaVu Sans Mono, monospace" font-size="11.3" font-weight="normal" fill="#1E2430" text-anchor="start">│   └── client/            Vite</text>
+<text xml:space="preserve" x="66" y="444.5" font-family="DejaVu Sans Mono, monospace" font-size="11.3" font-weight="bold" fill="#1E2430" text-anchor="start">├── infra/</text>
+<text xml:space="preserve" x="66" y="466.0" font-family="DejaVu Sans Mono, monospace" font-size="11.3" font-weight="normal" fill="#1F6FEB" text-anchor="start">│   ├── docker/    compose.yaml · compose.prod.yaml</text>
+<text xml:space="preserve" x="66" y="487.5" font-family="DejaVu Sans Mono, monospace" font-size="11.3" font-weight="normal" fill="#1F6FEB" text-anchor="start">│   ├── nginx/     nginx.conf</text>
+<text xml:space="preserve" x="66" y="509.0" font-family="DejaVu Sans Mono, monospace" font-size="11.3" font-weight="bold" fill="#7B4FD6" text-anchor="start">│   └── ansible/   inventaire · playbook · rôles</text>
+<text xml:space="preserve" x="66" y="530.5" font-family="DejaVu Sans Mono, monospace" font-size="11.3" font-weight="bold" fill="#1E2430" text-anchor="start">└── docs/</text>
+<rect x="50" y="604" width="400" height="462" rx="9" fill="#F4EFFD" stroke="#7B4FD6" stroke-width="1.4"/>
+<text xml:space="preserve" x="66" y="632" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="15" font-weight="bold" fill="#7B4FD6" text-anchor="start">Ansible · nœud de contrôle</text>
+<text xml:space="preserve" x="66" y="652" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="11.5" font-weight="normal" fill="#5B6472" text-anchor="start">Configure l'instance par SSH, sans agent installé</text>
+<rect x="66" y="666" width="368" height="30" rx="6" fill="#14213D" stroke="#14213D" stroke-width="1.2"/>
+<text xml:space="preserve" x="78" y="686" font-family="DejaVu Sans Mono, monospace" font-size="11.3" font-weight="normal" fill="#E6EDF7" text-anchor="start">$ ansible-playbook -i inventory.ini site.yml</text>
+<text xml:space="preserve" x="66" y="722" font-family="DejaVu Sans Mono, monospace" font-size="12" font-weight="bold" fill="#1E2430" text-anchor="start">infra/ansible/</text>
+<text xml:space="preserve" x="78" y="744" font-family="DejaVu Sans Mono, monospace" font-size="11" font-weight="bold" fill="#7B4FD6" text-anchor="start">inventory.ini</text>
+<text xml:space="preserve" x="248" y="744" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="11" font-weight="normal" fill="#5B6472" text-anchor="start">hôte EC2 (Elastic IP), utilisateur SSH</text>
+<text xml:space="preserve" x="78" y="764" font-family="DejaVu Sans Mono, monospace" font-size="11" font-weight="bold" fill="#7B4FD6" text-anchor="start">site.yml</text>
+<text xml:space="preserve" x="248" y="764" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="11" font-weight="normal" fill="#5B6472" text-anchor="start">playbook principal, applique les rôles</text>
+<text xml:space="preserve" x="78" y="784" font-family="DejaVu Sans Mono, monospace" font-size="11" font-weight="bold" fill="#7B4FD6" text-anchor="start">group_vars/vault.yml</text>
+<text xml:space="preserve" x="248" y="784" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="11" font-weight="normal" fill="#5B6472" text-anchor="start">secrets chiffrés (Ansible Vault)</text>
+<text xml:space="preserve" x="66" y="834" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="12" font-weight="bold" fill="#1E2430" text-anchor="start">Rôles exécutés dans l'ordre</text>
+<circle cx="76" cy="862" r="10" fill="#7B4FD6"/>
+<text xml:space="preserve" x="76" y="866" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="11" font-weight="bold" fill="#FFFFFF" text-anchor="middle">1</text>
+<text xml:space="preserve" x="94" y="866" font-family="DejaVu Sans Mono, monospace" font-size="12" font-weight="bold" fill="#7B4FD6" text-anchor="start">common</text>
+<text xml:space="preserve" x="170" y="866" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="11.3" font-weight="normal" fill="#1E2430" text-anchor="start">paquets, fuseau horaire, swap, mises à jour auto</text>
+<circle cx="76" cy="894" r="10" fill="#7B4FD6"/>
+<text xml:space="preserve" x="76" y="898" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="11" font-weight="bold" fill="#FFFFFF" text-anchor="middle">2</text>
+<text xml:space="preserve" x="94" y="898" font-family="DejaVu Sans Mono, monospace" font-size="12" font-weight="bold" fill="#7B4FD6" text-anchor="start">security</text>
+<text xml:space="preserve" x="170" y="898" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="11.3" font-weight="normal" fill="#1E2430" text-anchor="start">utilisateur deploy, SSH par clé, UFW, fail2ban</text>
+<circle cx="76" cy="926" r="10" fill="#7B4FD6"/>
+<text xml:space="preserve" x="76" y="930" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="11" font-weight="bold" fill="#FFFFFF" text-anchor="middle">3</text>
+<text xml:space="preserve" x="94" y="930" font-family="DejaVu Sans Mono, monospace" font-size="12" font-weight="bold" fill="#7B4FD6" text-anchor="start">docker</text>
+<text xml:space="preserve" x="170" y="930" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="11.3" font-weight="normal" fill="#1E2430" text-anchor="start">Docker Engine + plugin Compose v2</text>
+<circle cx="76" cy="958" r="10" fill="#7B4FD6"/>
+<text xml:space="preserve" x="76" y="962" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="11" font-weight="bold" fill="#FFFFFF" text-anchor="middle">4</text>
+<text xml:space="preserve" x="94" y="962" font-family="DejaVu Sans Mono, monospace" font-size="12" font-weight="bold" fill="#7B4FD6" text-anchor="start">deploy</text>
+<text xml:space="preserve" x="170" y="962" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="11.3" font-weight="normal" fill="#1E2430" text-anchor="start">clone du dépôt, .env depuis Vault,</text>
+<text xml:space="preserve" x="170" y="986" font-family="DejaVu Sans Mono, monospace" font-size="10.8" font-weight="normal" fill="#5B6472" text-anchor="start">docker compose … up -d --build</text>
+<rect x="66" y="1018" width="368" height="30" rx="6" fill="#FFFFFF" stroke="#7B4FD6" stroke-width="1" stroke-dasharray="4 3"/>
+<text xml:space="preserve" x="250.0" y="1038" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="11" font-weight="normal" fill="#7B4FD6" text-anchor="middle">Idempotent : relancer le playbook ne change que ce qui diffère</text>
+<polyline points="420,240 420,178" fill="none" stroke="#6B7280" stroke-width="2" stroke-linejoin="round" stroke-dasharray="6 4" marker-end="url(#a_gray)"/>
+<rect x="326" y="185" width="73.03999999999999" height="22" rx="11" fill="#FFFFFF" stroke="#6B7280" stroke-width="1"/>
+<text xml:space="preserve" x="362.52" y="200.5" font-family="DejaVu Sans Mono, monospace" font-size="11.5" font-weight="bold" fill="#6B7280" text-anchor="middle">git push</text>
+<rect x="510" y="168" width="1260" height="918" rx="12" fill="#FFFBF5" stroke="#E8890C" stroke-width="2"/>
+<rect x="524" y="156" width="98.39999999999999" height="24" rx="12" fill="#E8890C" stroke="#E8890C" stroke-width="1.2"/>
+<path d="M528 169 a5 5 0 0 1 9 -3 a4 4 0 0 1 6 4 a3 3 0 0 1 -1 6 h-12 a3.5 3.5 0 0 1 -2 -7z" fill="white"/>
+<text xml:space="preserve" x="548" y="173" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="12.5" font-weight="bold" fill="#FFFFFF" text-anchor="start">AWS Cloud</text>
+<rect x="530" y="204" width="1220" height="866" rx="12" fill="none" stroke="#6B7280" stroke-width="1.6" stroke-dasharray="6 4"/>
+<rect x="544" y="192" width="198.39999999999998" height="24" rx="12" fill="#6B7280" stroke="#6B7280" stroke-width="1.2"/>
+<text xml:space="preserve" x="552" y="209" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="12.5" font-weight="bold" fill="#FFFFFF" text-anchor="start">Région eu-west-3 (Paris)</text>
+<rect x="550" y="248" width="1180" height="806" rx="12" fill="#EEF8F0" stroke="#2F9E44" stroke-width="1.6"/>
+<rect x="564" y="236" width="228.79999999999998" height="24" rx="12" fill="#2F9E44" stroke="#2F9E44" stroke-width="1.2"/>
+<text xml:space="preserve" x="572" y="253" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="12.5" font-weight="bold" fill="#FFFFFF" text-anchor="start">VPC triqna-vpc · 10.0.0.0/16</text>
+<rect x="570" y="292" width="1140" height="746" rx="12" fill="#FFFFFF" stroke="#2F9E44" stroke-width="1.3" stroke-dasharray="5 3"/>
+<rect x="584" y="280" width="259.2" height="24" rx="12" fill="#2F9E44" stroke="#2F9E44" stroke-width="1.2"/>
+<text xml:space="preserve" x="592" y="297" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="12.5" font-weight="bold" fill="#FFFFFF" text-anchor="start">Sous-réseau public · 10.0.1.0/24</text>
+<rect x="590" y="334" width="1100" height="686" rx="12" fill="none" stroke="#D64545" stroke-width="1.6" stroke-dasharray="7 4"/>
+<rect x="604" y="322" width="212.39999999999998" height="24" rx="12" fill="#D64545" stroke="#D64545" stroke-width="1.2"/>
+<rect x="608" y="333" width="11" height="8" rx="1.5" fill="white"/><path d="M610 333 v-3 a3.5 3.5 0 0 1 7 0 v3" stroke="white" stroke-width="1.6" fill="none"/>
+<text xml:space="preserve" x="628" y="339" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="12.5" font-weight="bold" fill="#FFFFFF" text-anchor="start">Security Group triqna-sg</text>
+<rect x="612" y="370" width="222" height="226" rx="9" fill="#FFF5F5" stroke="#D64545" stroke-width="1.2"/>
+<text xml:space="preserve" x="626" y="394" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="13" font-weight="bold" fill="#D64545" text-anchor="start">Règles entrantes</text>
+<text xml:space="preserve" x="626" y="424" font-family="DejaVu Sans Mono, monospace" font-size="12" font-weight="bold" fill="#1E2430" text-anchor="start">TCP 80</text>
+<text xml:space="preserve" x="698" y="424" font-family="DejaVu Sans Mono, monospace" font-size="11.3" font-weight="normal" fill="#1E2430" text-anchor="start">0.0.0.0/0</text>
+<text xml:space="preserve" x="626" y="442" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="11" font-weight="normal" fill="#5B6472" text-anchor="start">HTTP public</text>
+<text xml:space="preserve" x="626" y="474" font-family="DejaVu Sans Mono, monospace" font-size="12" font-weight="bold" fill="#1E2430" text-anchor="start">TCP 443</text>
+<text xml:space="preserve" x="698" y="474" font-family="DejaVu Sans Mono, monospace" font-size="11.3" font-weight="normal" fill="#1E2430" text-anchor="start">0.0.0.0/0</text>
+<text xml:space="preserve" x="626" y="492" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="11" font-weight="normal" fill="#5B6472" text-anchor="start">HTTPS (TLS)</text>
+<text xml:space="preserve" x="626" y="524" font-family="DejaVu Sans Mono, monospace" font-size="12" font-weight="bold" fill="#1E2430" text-anchor="start">TCP 22</text>
+<text xml:space="preserve" x="698" y="524" font-family="DejaVu Sans Mono, monospace" font-size="11.3" font-weight="normal" fill="#1E2430" text-anchor="start">IP admin /32</text>
+<text xml:space="preserve" x="626" y="542" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="11" font-weight="normal" fill="#5B6472" text-anchor="start">SSH Ansible</text>
+<text xml:space="preserve" x="626" y="582" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="11" font-weight="bold" fill="#D64545" text-anchor="start">Tout le reste est refusé</text>
+<rect x="612" y="616" width="222" height="384" rx="9" fill="#F4EFFD" stroke="#7B4FD6" stroke-width="1.2"/>
+<text xml:space="preserve" x="626" y="640" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="13" font-weight="bold" fill="#7B4FD6" text-anchor="start">Système configuré</text>
+<text xml:space="preserve" x="626" y="658" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="13" font-weight="bold" fill="#7B4FD6" text-anchor="start">par Ansible</text>
+<circle cx="630" cy="686" r="3.2" fill="#7B4FD6"/>
+<text xml:space="preserve" x="640" y="690" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="11.3" font-weight="normal" fill="#1E2430" text-anchor="start">Ubuntu Server 24.04 LTS</text>
+<circle cx="630" cy="715" r="3.2" fill="#7B4FD6"/>
+<text xml:space="preserve" x="640" y="719" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="11.3" font-weight="normal" fill="#1E2430" text-anchor="start">utilisateur deploy (sudo)</text>
+<circle cx="630" cy="744" r="3.2" fill="#7B4FD6"/>
+<text xml:space="preserve" x="640" y="748" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="11.3" font-weight="normal" fill="#1E2430" text-anchor="start">SSH : clé seule, root interdit</text>
+<circle cx="630" cy="773" r="3.2" fill="#7B4FD6"/>
+<text xml:space="preserve" x="640" y="777" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="11.3" font-weight="normal" fill="#1E2430" text-anchor="start">pare-feu UFW : 22, 80, 443</text>
+<circle cx="630" cy="802" r="3.2" fill="#7B4FD6"/>
+<text xml:space="preserve" x="640" y="806" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="11.3" font-weight="normal" fill="#1E2430" text-anchor="start">fail2ban</text>
+<circle cx="630" cy="831" r="3.2" fill="#7B4FD6"/>
+<text xml:space="preserve" x="640" y="835" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="11.3" font-weight="normal" fill="#1E2430" text-anchor="start">unattended-upgrades</text>
+<circle cx="630" cy="860" r="3.2" fill="#7B4FD6"/>
+<text xml:space="preserve" x="640" y="864" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="11.3" font-weight="normal" fill="#1E2430" text-anchor="start">swap 2 Go</text>
+<circle cx="630" cy="889" r="3.2" fill="#7B4FD6"/>
+<text xml:space="preserve" x="640" y="893" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="11.3" font-weight="normal" fill="#1E2430" text-anchor="start">Docker Engine + Compose v2</text>
+<circle cx="630" cy="918" r="3.2" fill="#7B4FD6"/>
+<text xml:space="preserve" x="640" y="922" font-family="DejaVu Sans Mono, monospace" font-size="11.3" font-weight="normal" fill="#1E2430" text-anchor="start">/opt/triqna (dépôt cloné)</text>
+<circle cx="630" cy="947" r="3.2" fill="#7B4FD6"/>
+<text xml:space="preserve" x="640" y="951" font-family="DejaVu Sans Mono, monospace" font-size="11.3" font-weight="normal" fill="#1E2430" text-anchor="start">.env  0600  (Vault)</text>
+<rect x="858" y="364" width="810" height="636" rx="12" fill="#FFFFFF" stroke="#E8890C" stroke-width="2"/>
+<rect x="872" y="352" width="463.2" height="24" rx="12" fill="#E8890C" stroke="#E8890C" stroke-width="1.2"/>
+<rect x="876" y="358" width="11" height="11" rx="2" fill="none" stroke="white" stroke-width="1.6"/><rect x="879" y="361" width="5" height="5" fill="white"/>
+<text xml:space="preserve" x="896" y="369" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="12.5" font-weight="bold" fill="#FFFFFF" text-anchor="start">Instance EC2 · t3.xlarge · 4 vCPU · 16 Go · EBS gp3 40 Go</text>
+<rect x="876" y="390" width="774" height="32" rx="7" fill="#EAF2FE" stroke="#1F6FEB" stroke-width="1.2"/>
+<text xml:space="preserve" x="890" y="411" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="13" font-weight="bold" fill="#1F6FEB" text-anchor="start">Docker Engine + Compose v2</text>
+<text xml:space="preserve" x="1108" y="411" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="11.5" font-weight="normal" fill="#5B6472" text-anchor="start">build et exécution</text>
+<text xml:space="preserve" x="1279.0" y="411" font-family="DejaVu Sans Mono, monospace" font-size="11" font-weight="normal" fill="#1E2430" text-anchor="start">compose.yaml + compose.prod.yaml · profil frontend</text>
+<rect x="876" y="446" width="774" height="452" rx="12" fill="#FBFDFF" stroke="#1F6FEB" stroke-width="1.4"/>
+<rect x="890" y="434" width="220.0" height="24" rx="12" fill="#1F6FEB" stroke="#1F6FEB" stroke-width="1.2"/>
+<rect x="894" y="441" width="12" height="10" rx="1.5" fill="none" stroke="white" stroke-width="1.6"/><line x1="894" y1="445" x2="906" y2="445" stroke="white" stroke-width="1.6"/>
+<text xml:space="preserve" x="914" y="451" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="12.5" font-weight="bold" fill="#FFFFFF" text-anchor="start">Projet Compose « triqna »</text>
+<rect x="890" y="472" width="746" height="252" rx="10" fill="#F2F7FF" stroke="#1F6FEB" stroke-width="1.1" stroke-dasharray="5 3"/>
+<text xml:space="preserve" x="904" y="492" font-family="DejaVu Sans Mono, monospace" font-size="11.5" font-weight="bold" fill="#1F6FEB" text-anchor="start">réseau edge</text>
+<rect x="881.0" y="642" width="248" height="244" rx="10" fill="#E8F7F4" stroke="#0E9F8E" stroke-width="1.1" stroke-dasharray="5 3"/>
+<text xml:space="preserve" x="893.0" y="878" font-family="DejaVu Sans Mono, monospace" font-size="11" font-weight="bold" fill="#0E9F8E" text-anchor="start">réseau auth-data</text>
+<rect x="1139.0" y="642" width="248" height="244" rx="10" fill="#E8F7F4" stroke="#0E9F8E" stroke-width="1.1" stroke-dasharray="5 3"/>
+<text xml:space="preserve" x="1151.0" y="878" font-family="DejaVu Sans Mono, monospace" font-size="11" font-weight="bold" fill="#0E9F8E" text-anchor="start">réseau rides-data</text>
+<rect x="1397.0" y="642" width="248" height="244" rx="10" fill="#E8F7F4" stroke="#0E9F8E" stroke-width="1.1" stroke-dasharray="5 3"/>
+<text xml:space="preserve" x="1409.0" y="878" font-family="DejaVu Sans Mono, monospace" font-size="11" font-weight="bold" fill="#0E9F8E" text-anchor="start">réseau bookings-data</text>
+<rect x="890" y="472" width="746" height="252" rx="10" fill="none" stroke="#1F6FEB" stroke-width="1.1" stroke-dasharray="5 3"/>
+<rect x="1123.0" y="504" width="280" height="54" rx="9" fill="#FFFFFF" stroke="#14213D" stroke-width="1.6" filter="url(#sh)"/>
+<text xml:space="preserve" x="1263.0" y="529.0" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="14" font-weight="bold" fill="#14213D" text-anchor="middle">frontend · Nginx</text>
+<text xml:space="preserve" x="1263.0" y="546.0" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="11" font-weight="normal" fill="#5B6472" text-anchor="middle">fichiers statiques + proxy /api/</text>
+<text xml:space="preserve" x="1413.0" y="526" font-family="DejaVu Sans Mono, monospace" font-size="11" font-weight="bold" fill="#1F6FEB" text-anchor="start">0.0.0.0:80 → 8080</text>
+<rect x="1123.0" y="582" width="280" height="54" rx="9" fill="#EAF2FE" stroke="#1F6FEB" stroke-width="1.6" filter="url(#sh)"/>
+<text xml:space="preserve" x="1263.0" y="607.0" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="14" font-weight="bold" fill="#1F6FEB" text-anchor="middle">api-gateway</text>
+<text xml:space="preserve" x="1263.0" y="624.0" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="11" font-weight="normal" fill="#5B6472" text-anchor="middle">Spring Cloud Gateway · Java 25</text>
+<text xml:space="preserve" x="1413.0" y="604" font-family="DejaVu Sans Mono, monospace" font-size="11" font-weight="bold" fill="#5B6472" text-anchor="start">127.0.0.1:8000 → 8080</text>
+<rect x="891.0" y="662" width="228" height="52" rx="9" fill="#FFFFFF" stroke="#14213D" stroke-width="1.6" filter="url(#sh)"/>
+<text xml:space="preserve" x="1005.0" y="686.0" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="14" font-weight="bold" fill="#14213D" text-anchor="middle">auth-service</text>
+<text xml:space="preserve" x="1005.0" y="703.0" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="11" font-weight="normal" fill="#5B6472" text-anchor="middle">Spring Boot · Flyway</text>
+<rect x="1149.0" y="662" width="228" height="52" rx="9" fill="#FFFFFF" stroke="#14213D" stroke-width="1.6" filter="url(#sh)"/>
+<text xml:space="preserve" x="1263.0" y="686.0" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="14" font-weight="bold" fill="#14213D" text-anchor="middle">rides-service</text>
+<text xml:space="preserve" x="1263.0" y="703.0" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="11" font-weight="normal" fill="#5B6472" text-anchor="middle">ASP.NET Core 10</text>
+<rect x="1407.0" y="662" width="228" height="52" rx="9" fill="#FFFFFF" stroke="#14213D" stroke-width="1.6" filter="url(#sh)"/>
+<text xml:space="preserve" x="1521.0" y="686.0" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="14" font-weight="bold" fill="#14213D" text-anchor="middle">bookings-service</text>
+<text xml:space="preserve" x="1521.0" y="703.0" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="11" font-weight="normal" fill="#5B6472" text-anchor="middle">ASP.NET Core 10</text>
+<rect x="891.0" y="770" width="228" height="52" rx="9" fill="#FFF8EB" stroke="#B7791F" stroke-width="1.6" filter="url(#sh)"/>
+<text xml:space="preserve" x="1005.0" y="794.0" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="14" font-weight="bold" fill="#7A4E00" text-anchor="middle">auth-service-db</text>
+<text xml:space="preserve" x="1005.0" y="811.0" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="11" font-weight="normal" fill="#5B6472" text-anchor="middle">PostgreSQL 18</text>
+<rect x="1149.0" y="770" width="228" height="52" rx="9" fill="#FFF8EB" stroke="#B7791F" stroke-width="1.6" filter="url(#sh)"/>
+<text xml:space="preserve" x="1263.0" y="794.0" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="14" font-weight="bold" fill="#7A4E00" text-anchor="middle">rides-service-db</text>
+<text xml:space="preserve" x="1263.0" y="811.0" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="11" font-weight="normal" fill="#5B6472" text-anchor="middle">SQL Server 2025 Express</text>
+<rect x="1407.0" y="770" width="228" height="52" rx="9" fill="#FFF8EB" stroke="#B7791F" stroke-width="1.6" filter="url(#sh)"/>
+<text xml:space="preserve" x="1521.0" y="794.0" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="14" font-weight="bold" fill="#7A4E00" text-anchor="middle">bookings-service-db</text>
+<text xml:space="preserve" x="1521.0" y="811.0" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="11" font-weight="normal" fill="#5B6472" text-anchor="middle">SQL Server 2025 Express</text>
+<g transform="translate(935.0,844)"><ellipse cx="0" cy="0" rx="9" ry="3.5" fill="none" stroke="#B7791F" stroke-width="1.3"/><path d="M-9 0 v11 a9 3.5 0 0 0 18 0 v-11" fill="none" stroke="#B7791F" stroke-width="1.3"/></g>
+<text xml:space="preserve" x="951.0" y="856" font-family="DejaVu Sans Mono, monospace" font-size="10.8" font-weight="normal" fill="#7A4E00" text-anchor="start">auth-db-data</text>
+<g transform="translate(1193.0,844)"><ellipse cx="0" cy="0" rx="9" ry="3.5" fill="none" stroke="#B7791F" stroke-width="1.3"/><path d="M-9 0 v11 a9 3.5 0 0 0 18 0 v-11" fill="none" stroke="#B7791F" stroke-width="1.3"/></g>
+<text xml:space="preserve" x="1209.0" y="856" font-family="DejaVu Sans Mono, monospace" font-size="10.8" font-weight="normal" fill="#7A4E00" text-anchor="start">rides-db-data</text>
+<g transform="translate(1451.0,844)"><ellipse cx="0" cy="0" rx="9" ry="3.5" fill="none" stroke="#B7791F" stroke-width="1.3"/><path d="M-9 0 v11 a9 3.5 0 0 0 18 0 v-11" fill="none" stroke="#B7791F" stroke-width="1.3"/></g>
+<text xml:space="preserve" x="1467.0" y="856" font-family="DejaVu Sans Mono, monospace" font-size="10.8" font-weight="normal" fill="#7A4E00" text-anchor="start">bookings-db-data</text>
+<polyline points="1263.0,558 1263.0,580" fill="none" stroke="#1F6FEB" stroke-width="2" stroke-linejoin="round" marker-end="url(#a_blue)"/>
+<text xml:space="preserve" x="1271.0" y="574" font-family="DejaVu Sans Mono, monospace" font-size="10.5" font-weight="normal" fill="#1F6FEB" text-anchor="start">/api/*</text>
+<polyline points="1263.0,636 1263.0,646 1005.0,646 1005.0,660" fill="none" stroke="#1F6FEB" stroke-width="1.8" stroke-linejoin="round" marker-end="url(#a_blue)"/>
+<polyline points="1005.0,714 1005.0,768" fill="none" stroke="#0E9F8E" stroke-width="1.8" stroke-linejoin="round" marker-end="url(#a_teal)"/>
+<polyline points="1263.0,636 1263.0,646 1263.0,646 1263.0,660" fill="none" stroke="#1F6FEB" stroke-width="1.8" stroke-linejoin="round" marker-end="url(#a_blue)"/>
+<polyline points="1263.0,714 1263.0,768" fill="none" stroke="#0E9F8E" stroke-width="1.8" stroke-linejoin="round" marker-end="url(#a_teal)"/>
+<polyline points="1263.0,636 1263.0,646 1521.0,646 1521.0,660" fill="none" stroke="#1F6FEB" stroke-width="1.8" stroke-linejoin="round" marker-end="url(#a_blue)"/>
+<polyline points="1521.0,714 1521.0,768" fill="none" stroke="#0E9F8E" stroke-width="1.8" stroke-linejoin="round" marker-end="url(#a_teal)"/>
+<text xml:space="preserve" x="1013.0" y="659" font-family="DejaVu Sans Mono, monospace" font-size="10.3" font-weight="normal" fill="#1F6FEB" text-anchor="start">/api/auth/**</text>
+<text xml:space="preserve" x="1529.0" y="659" font-family="DejaVu Sans Mono, monospace" font-size="10.3" font-weight="normal" fill="#1F6FEB" text-anchor="start">/api/bookings/**</text>
+<text xml:space="preserve" x="1271.0" y="659" font-family="DejaVu Sans Mono, monospace" font-size="10.3" font-weight="normal" fill="#1F6FEB" text-anchor="start">/api/rides/**</text>
+<rect x="876" y="916" width="379.0" height="58" rx="8" fill="#F4EFFD" stroke="#7B4FD6" stroke-width="1.2"/>
+<text xml:space="preserve" x="890" y="939" font-family="DejaVu Sans Mono, monospace" font-size="12.5" font-weight="bold" fill="#7B4FD6" text-anchor="start">infra/docker/.env</text>
+<text xml:space="preserve" x="890" y="959" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="11" font-weight="normal" fill="#1E2430" text-anchor="start">généré par Ansible depuis le Vault · mode 0600</text>
+<rect x="1271.0" y="916" width="379.0" height="58" rx="8" fill="#FFF8EB" stroke="#B7791F" stroke-width="1.2"/>
+<text xml:space="preserve" x="1285.0" y="939" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="12.5" font-weight="bold" fill="#7A4E00" text-anchor="start">Volume EBS gp3 · /var/lib/docker</text>
+<text xml:space="preserve" x="1285.0" y="959" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="11" font-weight="normal" fill="#1E2430" text-anchor="start">données des bases · snapshots automatiques (DLM)</text>
+<rect x="1133.0" y="92" width="260" height="58" rx="9" fill="#FFFFFF" stroke="#1F6FEB" stroke-width="1.6" filter="url(#sh)"/>
+<text xml:space="preserve" x="1263.0" y="119.0" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="14" font-weight="bold" fill="#1F6FEB" text-anchor="middle">Utilisateurs</text>
+<text xml:space="preserve" x="1263.0" y="136.0" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="11" font-weight="normal" fill="#5B6472" text-anchor="middle">navigateur web · mobile</text>
+<rect x="1201.0" y="234" width="124" height="28" rx="14" fill="#2F9E44" stroke="#2F9E44" stroke-width="1.2"/>
+<text xml:space="preserve" x="1263.0" y="253" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="11.5" font-weight="bold" fill="#FFFFFF" text-anchor="middle">Internet Gateway</text>
+<rect x="1209.0" y="320" width="108" height="28" rx="14" fill="#E8890C" stroke="#E8890C" stroke-width="1.2"/>
+<text xml:space="preserve" x="1263.0" y="339" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="11.5" font-weight="bold" fill="#FFFFFF" text-anchor="middle">Elastic IP</text>
+<polyline points="1263.0,150 1263.0,232" fill="none" stroke="#1F6FEB" stroke-width="2.4" stroke-linejoin="round" marker-end="url(#a_blue)"/>
+<polyline points="1263.0,262 1263.0,318" fill="none" stroke="#1F6FEB" stroke-width="2.4" stroke-linejoin="round" marker-end="url(#a_blue)"/>
+<polyline points="1263.0,348 1263.0,502" fill="none" stroke="#1F6FEB" stroke-width="2.4" stroke-linejoin="round" marker-end="url(#a_blue)"/>
+<rect x="1277.0" y="199" width="165.73" height="22" rx="11" fill="#FFFFFF" stroke="#1F6FEB" stroke-width="1"/>
+<text xml:space="preserve" x="1359.865" y="214.5" font-family="DejaVu Sans Mono, monospace" font-size="11.5" font-weight="bold" fill="#1F6FEB" text-anchor="middle">HTTP :80 / HTTPS :443</text>
+<polyline points="450,904 608,904" fill="none" stroke="#7B4FD6" stroke-width="2.6" stroke-linejoin="round" marker-end="url(#a_purple)"/>
+<rect x="508.045" y="877" width="65.91" height="22" rx="11" fill="#FFFFFF" stroke="#7B4FD6" stroke-width="1"/>
+<text xml:space="preserve" x="541.0" y="892.5" font-family="DejaVu Sans Mono, monospace" font-size="11.5" font-weight="bold" fill="#7B4FD6" text-anchor="middle">SSH :22</text>
+<text xml:space="preserve" x="545.0" y="928" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="10.8" font-weight="normal" fill="#7B4FD6" text-anchor="middle">clé privée · IP admin</text>
+<polyline points="470,140 846,140 846,406 874,406" fill="none" stroke="#6B7280" stroke-width="2" stroke-linejoin="round" stroke-dasharray="6 4" marker-end="url(#a_gray)"/>
+<rect x="490" y="115" width="237.03" height="22" rx="11" fill="#FFFFFF" stroke="#6B7280" stroke-width="1"/>
+<text xml:space="preserve" x="608.515" y="130.5" font-family="DejaVu Sans Mono, monospace" font-size="11.5" font-weight="bold" fill="#6B7280" text-anchor="middle">git clone / pull  (rôle deploy)</text>
+<rect x="30" y="1108" width="1180" height="140" rx="12" fill="#FFFFFF" stroke="#D8DEE8" stroke-width="1.2" filter="url(#sh)"/>
+<text xml:space="preserve" x="50" y="1138" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="15" font-weight="bold" fill="#14213D" text-anchor="start">Déploiement de bout en bout</text>
+<rect x="50" y="1154" width="208" height="76" rx="9" fill="#F7F9FC" stroke="#6B7280" stroke-width="1.4"/>
+<circle cx="74" cy="1180" r="13" fill="#6B7280"/>
+<text xml:space="preserve" x="74" y="1185" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="13" font-weight="bold" fill="#FFFFFF" text-anchor="middle">1</text>
+<text xml:space="preserve" x="96" y="1185" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="14" font-weight="bold" fill="#6B7280" text-anchor="start">Commit</text>
+<text xml:space="preserve" x="66" y="1214" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="11.3" font-weight="normal" fill="#1E2430" text-anchor="start">git push sur main</text>
+<polyline points="260,1192 278,1192" fill="none" stroke="#6B7280" stroke-width="1.6" stroke-linejoin="round" marker-end="url(#a_gray)"/>
+<rect x="280" y="1154" width="208" height="76" rx="9" fill="#F7F9FC" stroke="#E8890C" stroke-width="1.4"/>
+<circle cx="304" cy="1180" r="13" fill="#E8890C"/>
+<text xml:space="preserve" x="304" y="1185" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="13" font-weight="bold" fill="#FFFFFF" text-anchor="middle">2</text>
+<text xml:space="preserve" x="326" y="1185" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="14" font-weight="bold" fill="#E8890C" text-anchor="start">Provision</text>
+<text xml:space="preserve" x="296" y="1214" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="11.3" font-weight="normal" fill="#1E2430" text-anchor="start">EC2, VPC, SG, Elastic IP</text>
+<polyline points="490,1192 508,1192" fill="none" stroke="#6B7280" stroke-width="1.6" stroke-linejoin="round" marker-end="url(#a_gray)"/>
+<rect x="510" y="1154" width="208" height="76" rx="9" fill="#F7F9FC" stroke="#7B4FD6" stroke-width="1.4"/>
+<circle cx="534" cy="1180" r="13" fill="#7B4FD6"/>
+<text xml:space="preserve" x="534" y="1185" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="13" font-weight="bold" fill="#FFFFFF" text-anchor="middle">3</text>
+<text xml:space="preserve" x="556" y="1185" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="14" font-weight="bold" fill="#7B4FD6" text-anchor="start">Configurer</text>
+<text xml:space="preserve" x="526" y="1214" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="11.3" font-weight="normal" fill="#1E2430" text-anchor="start">ansible-playbook site.yml</text>
+<polyline points="720,1192 738,1192" fill="none" stroke="#6B7280" stroke-width="1.6" stroke-linejoin="round" marker-end="url(#a_gray)"/>
+<rect x="740" y="1154" width="208" height="76" rx="9" fill="#F7F9FC" stroke="#1F6FEB" stroke-width="1.4"/>
+<circle cx="764" cy="1180" r="13" fill="#1F6FEB"/>
+<text xml:space="preserve" x="764" y="1185" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="13" font-weight="bold" fill="#FFFFFF" text-anchor="middle">4</text>
+<text xml:space="preserve" x="786" y="1185" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="14" font-weight="bold" fill="#1F6FEB" text-anchor="start">Construire</text>
+<text xml:space="preserve" x="756" y="1214" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="11.3" font-weight="normal" fill="#1E2430" text-anchor="start">images prod sur l'instance</text>
+<polyline points="950,1192 968,1192" fill="none" stroke="#6B7280" stroke-width="1.6" stroke-linejoin="round" marker-end="url(#a_gray)"/>
+<rect x="970" y="1154" width="208" height="76" rx="9" fill="#F7F9FC" stroke="#0E9F8E" stroke-width="1.4"/>
+<circle cx="994" cy="1180" r="13" fill="#0E9F8E"/>
+<text xml:space="preserve" x="994" y="1185" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="13" font-weight="bold" fill="#FFFFFF" text-anchor="middle">5</text>
+<text xml:space="preserve" x="1016" y="1185" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="14" font-weight="bold" fill="#0E9F8E" text-anchor="start">Servir</text>
+<text xml:space="preserve" x="986" y="1214" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="11.3" font-weight="normal" fill="#1E2430" text-anchor="start">Nginx relaie /api/ à la passerelle</text>
+<rect x="1230" y="1108" width="540" height="140" rx="12" fill="#FFFFFF" stroke="#D8DEE8" stroke-width="1.2" filter="url(#sh)"/>
+<text xml:space="preserve" x="1250" y="1138" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="15" font-weight="bold" fill="#14213D" text-anchor="start">Légende</text>
+<polyline points="1250,1166 1290,1166" fill="none" stroke="#1F6FEB" stroke-width="2.2" stroke-linejoin="round" marker-end="url(#a_blue)"/>
+<text xml:space="preserve" x="1300" y="1170" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="11.5" font-weight="normal" fill="#1E2430" text-anchor="start">Trafic HTTP des utilisateurs</text>
+<polyline points="1512,1166 1552,1166" fill="none" stroke="#0E9F8E" stroke-width="2.2" stroke-linejoin="round" marker-end="url(#a_teal)"/>
+<text xml:space="preserve" x="1562" y="1170" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="11.5" font-weight="normal" fill="#1E2430" text-anchor="start">Accès d'un service à sa base</text>
+<polyline points="1250,1196 1290,1196" fill="none" stroke="#7B4FD6" stroke-width="2.2" stroke-linejoin="round" marker-end="url(#a_purple)"/>
+<text xml:space="preserve" x="1300" y="1200" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="11.5" font-weight="normal" fill="#1E2430" text-anchor="start">Configuration Ansible (SSH)</text>
+<polyline points="1512,1196 1552,1196" fill="none" stroke="#6B7280" stroke-width="2.2" stroke-linejoin="round" stroke-dasharray="6 4" marker-end="url(#a_gray)"/>
+<text xml:space="preserve" x="1562" y="1200" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="11.5" font-weight="normal" fill="#1E2430" text-anchor="start">Flux du code source (Git)</text>
+<rect x="1250" y="1216" width="22" height="16" rx="4" fill="none" stroke="#D64545" stroke-width="1.5" stroke-dasharray="7 4"/>
+<text xml:space="preserve" x="1280" y="1229" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="11.3" font-weight="normal" fill="#1E2430" text-anchor="start">Security Group</text>
+<rect x="1422" y="1216" width="22" height="16" rx="4" fill="none" stroke="#0E9F8E" stroke-width="1.5" stroke-dasharray="5 3"/>
+<text xml:space="preserve" x="1452" y="1229" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="11.3" font-weight="normal" fill="#1E2430" text-anchor="start">Réseau Docker privé</text>
+<rect x="1594" y="1216" width="22" height="16" rx="4" fill="none" stroke="#B7791F" stroke-width="1.5"/>
+<text xml:space="preserve" x="1624" y="1229" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="11.3" font-weight="normal" fill="#1E2430" text-anchor="start">Données persistantes</text>
+</svg>
