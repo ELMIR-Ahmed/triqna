@@ -5,13 +5,13 @@ ARG UID=1000
 ARG GID=1000
 
 RUN apt-get update \
- && apt-get install -y --no-install-recommends passwd curl \
- && rm -rf /var/lib/apt/lists/*
+  && apt-get install -y --no-install-recommends passwd curl \
+  && rm -rf /var/lib/apt/lists/*
 
 RUN (groupadd -g ${GID} dev 2>/dev/null || true) \
- && useradd -m -u ${UID} -g ${GID} -s /bin/bash dev \
- && mkdir -p /home/dev/.m2/repository /src \
- && chown -R ${UID}:${GID} /home/dev /src
+  && useradd -m -u ${UID} -g ${GID} -s /bin/bash dev \
+  && mkdir -p /home/dev/.m2/repository /src \
+  && chown -R ${UID}:${GID} /home/dev /src
 
 USER dev
 ENV HOME=/home/dev

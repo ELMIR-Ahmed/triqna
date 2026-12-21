@@ -13,8 +13,8 @@ RUN java -Djarmode=tools -jar app.jar extract --layers --destination extracted
 
 FROM eclipse-temurin:25-jre-alpine AS runtime
 RUN apk add --no-cache curl \
- && addgroup -S -g 10001 app \
- && adduser -S -D -H -u 10001 -G app -s /sbin/nologin app
+  && addgroup -S -g 10001 app \
+  && adduser -S -D -H -u 10001 -G app -s /sbin/nologin app
 WORKDIR /app
 COPY --from=extract /build/extracted/dependencies/ ./
 COPY --from=extract /build/extracted/spring-boot-loader/ ./
